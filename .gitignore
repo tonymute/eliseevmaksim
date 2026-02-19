@@ -1,0 +1,19 @@
+# Файлы с конфиденциальными данными
+wp-config.php
+.env
+*.log
+
+# Папки с медиафайлами (обычно большие)
+wp-content/uploads/
+wp-content/blogs.dir/
+wp-content/upgrade/
+
+# Локальные папки сервера
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Кэш и временные файлы
+wp-content/cache/
+*.tmp
