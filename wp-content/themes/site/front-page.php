@@ -34,38 +34,40 @@
                                             $image = get_sub_field('post_img');
                                             if ($image):
                                                 ?>
-                                                            <div class="carousel-item <?php echo ($slide_index === 0) ? 'active' : ''; ?>">
-                                            <a href="<?php echo $image ?>" data-fancybox="gallery-<?php the_ID(); ?>">
-                                            <img src="<?php echo $image ?>">
-                                                 </a>
-                                        </div>
-                                    <?php
-                                    $slide_index++;
+                                                <div class="carousel-item <?php echo ($slide_index === 0) ? 'active' : ''; ?>">
+                                                    <a href="<?php echo $image ?>" data-fancybox="gallery-<?php the_ID(); ?>">
+                                                        <img src="<?php echo $image ?>">
+                                                    </a>
+                                                </div>
+                                                <?php
+                                                $slide_index++;
                                             endif;
                                         endwhile;
                                         ?>
- 
-                                               </div>
 
-                                    
-                                       <button class="carousel-control-prev" type="button" data-bs-target="#carousel-<?php the_ID(); ?>" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon"></span>
+                                    </div>
+
+
+                                    <button class="carousel-control-prev" type="button"
+                                        data-bs-target="#carousel-<?php the_ID(); ?>" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span>
                                     </button>
-                                        <button class="carousel-control-next" type="button" data-bs-target="#carousel-<?php the_ID(); ?>" data-bs-slide="next">
-                            <span class="carousel-control-next-icon"></span>
-                                        </button>
-               
-                                </di     v>
-                   <?php endif; ?>
-                
-            <h3>
-                                <a href="<?php the_permalink(); ?>">
-            <?php the_title(); ?>
-                </a>
-            </h3>
+                                    <button class="carousel-control-next" type="button"
+                                        data-bs-target="#carousel-<?php the_ID(); ?>" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span>
+                                    </button>
 
-        </article>
-                                <?php
+                                    </di v>
+                                <?php endif; ?>
+
+                                <h3>
+                                    <a href="<?php the_permalink(); ?>">
+                                        <?php the_title(); ?>
+                                    </a>
+                                </h3>
+
+                        </article>
+                        <?php
                     endwhile;
                     wp_reset_postdata();
                 endif;
